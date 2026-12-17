@@ -1,0 +1,611 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TastyBite - Delicious food, fresh ingredients and great taste.">
+    <title>TastyBite | Delicious Food, Better Mood</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#home" class="logo">Tasty<span>Bite.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="./menu.html">Menu</a>
+                <a href="#about">About</a>
+                <a href="#reservation">Reservation</a>
+                <a href="#testimonials">Blog</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-button" id="cartButton">
+                    🛒 Cart <span id="cartCount">0</span>
+                </button>
+
+                <a href="#popular" class="btn btn-primary order-btn">
+                    Order Now
+                </a>
+            </div>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="eyebrow">WELCOME TO TASTYBITE</span>
+
+                <h1>
+                    Delicious Food,<br>
+                    <span>Better Mood.</span>
+                </h1>
+
+                <p>Fresh ingredients. Great taste. Crafted for you.</p>
+
+                <div class="hero-buttons">
+                    <a href="#popular" class="btn btn-primary">Order Now →</a>
+                    <a href="#about" class="btn btn-outline">Discover More</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- MENU CATEGORIES -->
+        <section class="section container" id="categories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE OUR MENU</span>
+                    <h2>Our Menu Categories</h2>
+                    <p>Choose your favourite food category.</p>
+                </div>
+
+                <a href="./menu.html" class="view-all">View All →</a>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card" data-category="pizza">
+                    <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=400" alt="Pizza">
+                    <h3>Pizza</h3>
+                </button>
+
+                <button class="category-card" data-category="burger">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+                    <h3>Burger</h3>
+                </button>
+
+                <button class="category-card" data-category="rice">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400" alt="Rice">
+                    <h3>Rice</h3>
+                </button>
+
+                <button class="category-card" data-category="salad">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400" alt="Salad">
+                    <h3>Salad</h3>
+                </button>
+
+                <button class="category-card" data-category="drinks">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400" alt="Drinks">
+                    <h3>Drinks</h3>
+                </button>
+
+                <button class="category-card" data-category="dessert">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Cake">
+                    <h3>Dessert</h3>
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- POPULAR DISHES -->
+        <section class="section popular-section" id="popular">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">CUSTOMER FAVOURITES</span>
+                        <h2>Popular Dishes</h2>
+                        <p>Discover the meals everyone is talking about.</p>
+                    </div>
+
+                    <a href="./menu.html" class="view-all">View All →</a>
+                </div>
+
+                <div class="product-grid" id="productGrid">
+
+                    <!-- PRODUCT 1 -->
+                    <article class="product-card" data-category="pizza">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600" alt="Pizza Margherita">
+                            <span class="food-tag">Popular</span>
+                        </div>
+
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>(4.9)</span></div>
+
+                            <h3>Pizza Margherita</h3>
+                            <p>Fresh cheese, tomato and basil.</p>
+
+                            <div class="product-bottom">
+                                <strong>₦12,000</strong>
+
+                                <button
+                                    class="add-cart"
+                                    data-name="Pizza Margherita"
+                                    data-price="12000"
+                                    data-image="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600">
+                                    + Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <!-- PRODUCT 2 -->
+                    <article class="product-card" data-category="burger">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Classic Burger">
+                        </div>
+
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>(4.8)</span></div>
+
+                            <h3>Classic Burger</h3>
+                            <p>Juicy beef with fresh vegetables.</p>
+
+                            <div class="product-bottom">
+                                <strong>₦10,500</strong>
+
+                                <button
+                                    class="add-cart"
+                                    data-name="Classic Burger"
+                                    data-price="10500"
+                                    data-image="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600">
+                                    + Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <!-- PRODUCT 3 -->
+                    <article class="product-card" data-category="rice">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600" alt="Jollof Rice">
+                        </div>
+
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>(4.9)</span></div>
+
+                            <h3>Special Jollof Rice</h3>
+                            <p>Delicious rice with special spices.</p>
+
+                            <div class="product-bottom">
+                                <strong>₦8,500</strong>
+
+                                <button
+                                    class="add-cart"
+                                    data-name="Special Jollof Rice"
+                                    data-price="8500"
+                                    data-image="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600">
+                                    + Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <!-- PRODUCT 4 -->
+                    <article class="product-card" data-category="salad">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600" alt="Fresh Salad">
+                        </div>
+
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>(4.7)</span></div>
+
+                            <h3>Fresh Garden Salad</h3>
+                            <p>Fresh vegetables and tasty dressing.</p>
+
+                            <div class="product-bottom">
+                                <strong>₦6,000</strong>
+
+                                <button
+                                    class="add-cart"
+                                    data-name="Fresh Garden Salad"
+                                    data-price="6000"
+                                    data-image="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600">
+                                    + Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <!-- PRODUCT 5 -->
+                    <article class="product-card" data-category="drinks">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600" alt="Fresh Juice">
+                        </div>
+
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>(4.8)</span></div>
+
+                            <h3>Fresh Fruit Juice</h3>
+                            <p>A refreshing blend of fresh fruits.</p>
+
+                            <div class="product-bottom">
+                                <strong>₦3,500</strong>
+
+                                <button
+                                    class="add-cart"
+                                    data-name="Fresh Fruit Juice"
+                                    data-price="3500"
+                                    data-image="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600">
+                                    + Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+
+                    <!-- PRODUCT 6 -->
+                    <article class="product-card" data-category="dessert">
+
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate Cake">
+                        </div>
+
+                        <div class="product-info">
+                            <div class="rating">★★★★★ <span>(4.9)</span></div>
+
+                            <h3>Chocolate Cake</h3>
+                            <p>Soft chocolate cake with cream.</p>
+
+                            <div class="product-bottom">
+                                <strong>₦5,000</strong>
+
+                                <button
+                                    class="add-cart"
+                                    data-name="Chocolate Cake"
+                                    data-price="5000"
+                                    data-image="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600">
+                                    + Add
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="no-results" id="noResults">
+                    No dishes found in this category.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- PROMOTION -->
+        <section class="promo-section container">
+
+            <div class="promo-content">
+                <span class="eyebrow">SPECIAL OFFER</span>
+
+                <h2>Get <span>30% OFF</span></h2>
+                <h3>On Your First Order</h3>
+
+                <p>Enjoy delicious meals at amazing prices.</p>
+
+                <a href="#popular" class="btn btn-promo">Order Now →</a>
+            </div>
+
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=800" alt="Delicious food offer">
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="section container about-section" id="about">
+
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900" alt="Restaurant interior">
+            </div>
+
+            <div class="about-content">
+
+                <span class="eyebrow">ABOUT TASTYBITE</span>
+
+                <h2>We Serve Happiness, One Plate at a Time.</h2>
+
+                <p>
+                    At TastyBite, we believe that great food brings people together.
+                    Our meals are prepared with carefully selected ingredients,
+                    passion and a commitment to excellent taste.
+                </p>
+
+                <div class="about-features">
+                    <div><span>✓</span> Fresh Ingredients</div>
+                    <div><span>✓</span> Experienced Chefs</div>
+                    <div><span>✓</span> Fast Delivery</div>
+                    <div><span>✓</span> Quality Service</div>
+                </div>
+
+                <a href="#contact" class="btn btn-primary">Learn More →</a>
+
+            </div>
+        </section>
+
+
+        <!-- RESERVATION -->
+        <section class="reservation-section" id="reservation">
+
+            <div class="container reservation-content">
+
+                <span class="eyebrow">BOOK YOUR TABLE</span>
+
+                <h2>Enjoy a Wonderful Dining Experience</h2>
+
+                <p>Planning a special occasion? Reserve your table with us.</p>
+
+                <form id="reservationForm" class="reservation-form">
+
+                    <input type="text" id="guestName" placeholder="Your Name" required>
+
+                    <input type="email" id="guestEmail" placeholder="Email Address" required>
+
+                    <input type="date" id="bookingDate" required>
+
+                    <select id="guestNumber" required>
+                        <option value="">Number of Guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                    </select>
+
+                    <button type="submit" class="btn btn-primary">
+                        Book a Table
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+
+        <!-- TESTIMONIALS -->
+        <section class="section container" id="testimonials">
+
+            <div class="section-heading centered">
+                <div>
+                    <span class="eyebrow">TESTIMONIALS</span>
+                    <h2>What Our Customers Say</h2>
+                    <p>Real experiences from our happy customers.</p>
+                </div>
+            </div>
+
+            <div class="testimonial-grid">
+
+                <article class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p>"The food was absolutely delicious. Everything was fresh and the service was excellent!"</p>
+                    <h3>David Johnson</h3>
+                    <span>Regular Customer</span>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p>"TastyBite has become my favourite place to order food. I love the quality and taste."</p>
+                    <h3>Sarah Williams</h3>
+                    <span>Food Lover</span>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="rating">★★★★★</div>
+                    <p>"Amazing experience! The meals arrived fresh and the presentation was beautiful."</p>
+                    <h3>Michael Brown</h3>
+                    <span>Happy Customer</span>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter-section">
+
+            <div class="container newsletter-content">
+
+                <div>
+                    <span class="eyebrow">STAY UPDATED</span>
+                    <h2>Get Delicious Updates!</h2>
+                    <p>Subscribe to hear about special offers and new meals.</p>
+                </div>
+
+                <form id="newsletterForm" class="newsletter-form">
+
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                    <button type="submit">Subscribe</button>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">Tasty<span>Bite.</span></a>
+
+                <p>Good food. Great mood. Unforgettable taste.</p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Instagram">◎</a>
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                </div>
+
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="./menu.html">Our Menu</a>
+                <a href="#reservation">Reservation</a>
+            </div>
+
+            <div>
+                <h3>Opening Hours</h3>
+                <p>Monday - Friday: 8am - 10pm</p>
+                <p>Saturday: 9am - 11pm</p>
+                <p>Sunday: 10am - 9pm</p>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>📍 Lagos, Nigeria</p>
+                <p>📞 +234 901 215 4115</p>
+                <p>✉ hello@tastybite.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TastyBite. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <aside class="cart-sidebar" id="cartSidebar">
+
+        <div class="cart-header">
+            <h2>Your Shopping Cart</h2>
+            <button id="closeCart" aria-label="Close cart">✕</button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty.</p>
+        </div>
+
+        <!-- UPDATED WHATSAPP CHECKOUT -->
+        <div class="cart-footer">
+
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">₦0</strong>
+            </div>
+
+            <div class="checkout-details">
+
+                <h3>Delivery Details</h3>
+
+                <label for="customerName">Your Name</label>
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your full name"`
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="customerPhone">Your Phone Number</label>
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="e.g. 08012345678"
+                    autocomplete="tel"
+                    required
+                >
+
+                <label for="deliveryAddress">Delivery Address</label>
+                <textarea
+                    id="deliveryAddress"
+                    placeholder="Enter your complete delivery address"
+                    rows="3"
+                    autocomplete="street-address"
+                    required
+                ></textarea>
+
+                <label for="orderNote">Additional Instructions (Optional)</label>
+                <textarea
+                    id="orderNote"
+                    placeholder="Any special instructions?"
+                    rows="2"
+                ></textarea>
+
+            </div>
+
+            <button class="checkout-btn" id="checkoutButton">
+                Order via WhatsApp
+            </button>
+
+            <p class="checkout-note">
+                Your order details will be prepared in WhatsApp.
+                You must press Send in WhatsApp to submit your order.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
